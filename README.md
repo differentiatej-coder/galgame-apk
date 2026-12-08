@@ -11,7 +11,7 @@
 | 作品 | 原作 | 快应用移植 / 改编 |
 | --- | --- | --- |
 | **沙耶之歌** | Nitroplus「沙耶の唄」 | 快应用移植：[@liuyuze61](https://github.com/liuyuze61) |
-| **千恋万花** | ゆずソフト「千恋＊万花」 | 引擎源码：[@liuyuze61](https://github.com/liuyuze61)<br>改编：@ppyycc<br>剧本：@假鲜葱<br>UI：@无源流沙 |
+| **千恋万花** | ゆずソフト「千恋＊万花」 | 引擎源码：[@liuyuze61](https://github.com/liuyuze61)<br>改编：[@ppyycc](https://github.com/ppyycc)<br>剧本：@假鲜葱<br>UI：@无源流沙 |
 
 感谢以上作者。本仓库的 APK 是在他们作品基础上做的格式转换，剧本与图片资源未作修改（仅清理了原生引擎的音效标记）。
 
