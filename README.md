@@ -1,7 +1,19 @@
 # 快应用 → 安卓 APK：沙耶之歌 / 千恋万花
 
+> **仅供学习交流使用。** 请于下载后 24 小时内删除，禁止商用、禁止二次传播。
+> 剧本、美术等版权归原作者与移植作者所有，本仓库只做格式转换（快应用 → Android WebView）。
+
 这两个包原本是「快应用」格式（`manifest.json` + `pages/`，给手表做的），在安卓手机上没法直接安装。
 这里把包里的剧本和图片抽出来，重做成独立 APK：WebView 外壳 + 自写的视觉小说引擎，离线运行、无广告、无网络权限。
+
+## 原作者与移植作者
+
+| 作品 | 原作 | 快应用移植 / 改编 |
+| --- | --- | --- |
+| **沙耶之歌** | Nitroplus「沙耶の唄」 | 快应用移植：[@liuyuze61](https://github.com/liuyuze61) |
+| **千恋万花** | ゆずソフト「千恋＊万花」 | 引擎源码：[@liuyuze61](https://github.com/liuyuze61)<br>改编：@ppyycc<br>剧本：@假鲜葱<br>UI：@无源流沙 |
+
+感谢以上作者。本仓库的 APK 是在他们作品基础上做的格式转换，剧本与图片资源未作修改（仅清理了原生引擎的音效标记）。
 
 ## 下载
 
@@ -10,13 +22,13 @@
 | 沙耶之歌 | [Saya-no-Uta-1.2.0.apk](https://github.com/differentiatej-coder/galgame-apk/releases/download/v1.0.0/Saya-no-Uta-1.2.0.apk) | 1.2.0 | `com.saya.nouta` | 6.4 MB |
 | 千恋万花 | [Senren-Banka-1.2.6.apk](https://github.com/differentiatej-coder/galgame-apk/releases/download/v1.0.0/Senren-Banka-1.2.6.apk) | 1.2.6 | `com.senren.banka` | 5.6 MB |
 
-也可以直接进 [Releases](https://github.com/differentiatej-coder/galgame-apk/releases/tag/v1.0.0) 页面点下载。
+也可以进 [Releases](https://github.com/differentiatej-coder/galgame-apk/releases/tag/v1.0.0) 页面点下载。
 
 SHA-256：
 
 ```
-308ea5c4311515035303e45b605b13124ac2b5699a15d90eaa5d36924b0f5a89  Saya-no-Uta-1.2.0.apk
-cbac7f40a3e9af2f6dc8e7381061403a97ade230b3f4a8b9555c0ad66ece0579  Senren-Banka-1.2.6.apk
+5f797694ab5eb0fd4b6e0b78345439e23c50c0efb037b50c9e1178a7045eed82  Saya-no-Uta-1.2.0.apk
+745b309c08f785896666ce071c809d7adcf85a83b03216d7e1346f579bb79e4b  Senren-Banka-1.2.6.apk
 ```
 
 ## 内容
@@ -36,11 +48,13 @@ cbac7f40a3e9af2f6dc8e7381061403a97ade230b3f4a8b9555c0ad66ece0579  Senren-Banka-1
 - 自动存档 + 6 个手动存档位、章节选择
 - 文字速度 / 字号 / 文字颜色、背景「适应 / 填充」、振动开关、自动播放
 - 右滑呼出菜单；返回键 = 关面板 / 开菜单 / 退出
+- 标题页与「关于」页均标注原作者、移植作者及「仅供学习交流」声明
 - 存档优先走 App 的 SharedPreferences，避开 WebView 在 `file://` 下 localStorage 不可用导致丢档的问题
 
-## 说明
+## 免责声明
 
-- 两个作品都是非商业的粉丝移植：沙耶之歌移植 `@liuyuze61`；千恋万花源码 `@liuyuze61`、改编 `@ppyycc`、剧本 `@假鲜葱`、UI `@无源流沙`。
-- 原作版权归 Nitroplus「沙耶の唄」/ ゆずソフト「千恋＊万花」所有。
-- 本仓库只做格式转换，供个人保存与学习，请勿商业使用或大范围传播，下载后 24 小时内删除。
-- 内容包含血腥、暴力及成人向描写，请自行判断是否适合游玩。
+1. 本仓库内容仅供**学习交流**使用，请勿用于任何商业用途。
+2. 请于下载后 **24 小时内删除**，请勿在公开平台转载、传播。
+3. 所有剧本、图片、音乐等素材版权归原作者（Nitroplus / ゆずソフト）及移植作者（@liuyuze61、@ppyycc、@假鲜葱、@无源流沙）所有。
+4. 内容包含血腥、暴力及成人向描写，请自行判断是否适合；因使用本仓库内容产生的一切后果由使用者自负。
+5. 如有侵权，请联系删除。
